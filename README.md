@@ -9,7 +9,7 @@ A short text that thanks its reader by showing a small, steady kindness rather t
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 ---
